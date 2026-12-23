@@ -1,12 +1,18 @@
-# VT Doc Guardian
+<h1 align="center">VT Doc Guardian</h1>
 
-Script de terminal que verifica no VirusTotal se os documentos de uma pasta já foram detectados como ameaça.
+<p align="center">Script de terminal que verifica no VirusTotal se os documentos de uma pasta já foram detectados como ameaça.</p>
 
-[![CI](https://github.com/thinkmadu/vt-doc-guardian/actions/workflows/ci.yml/badge.svg)](https://github.com/thinkmadu/vt-doc-guardian/actions/workflows/ci.yml)
-[![Python 3.12+](https://img.shields.io/badge/python-3.12+-3776AB?style=flat&logo=python&logoColor=white)](pyproject.toml)
-[![Licença MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-green?style=flat)](LICENSE)
+<p align="center">
+  <a href="https://github.com/thinkmadu/vt-doc-guardian/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/thinkmadu/vt-doc-guardian/actions/workflows/ci.yml/badge.svg"></a>
+  <a href="pyproject.toml"><img alt="Python 3.12+" src="https://img.shields.io/badge/python-3.12+-3776AB?style=flat&logo=python&logoColor=white"></a>
+  <a href="LICENSE"><img alt="Licença MIT" src="https://img.shields.io/badge/licen%C3%A7a-MIT-green?style=flat"></a>
+</p>
 
-**Português** · [English](README.en.md)
+<p align="center">
+  <strong>Português</strong> · <a href="README.en.md" title="Read in English" aria-label="Read in English">English</a>
+</p>
+
+---
 
 Por padrão, só o hash SHA-256 de cada documento sai da sua máquina. O script não envia o conteúdo, não move e não apaga nada sem você pedir.
 

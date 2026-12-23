@@ -1,12 +1,18 @@
-# VT Doc Guardian
+<h1 align="center">VT Doc Guardian</h1>
 
-Terminal script that checks VirusTotal for known detections of the documents in a folder.
+<p align="center">Terminal script that checks VirusTotal for known detections of the documents in a folder.</p>
 
-[![CI](https://github.com/thinkmadu/vt-doc-guardian/actions/workflows/ci.yml/badge.svg)](https://github.com/thinkmadu/vt-doc-guardian/actions/workflows/ci.yml)
-[![Python 3.12+](https://img.shields.io/badge/python-3.12+-3776AB?style=flat&logo=python&logoColor=white)](pyproject.toml)
-[![MIT license](https://img.shields.io/badge/license-MIT-green?style=flat)](LICENSE)
+<p align="center">
+  <a href="https://github.com/thinkmadu/vt-doc-guardian/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/thinkmadu/vt-doc-guardian/actions/workflows/ci.yml/badge.svg"></a>
+  <a href="pyproject.toml"><img alt="Python 3.12+" src="https://img.shields.io/badge/python-3.12+-3776AB?style=flat&logo=python&logoColor=white"></a>
+  <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-green?style=flat"></a>
+</p>
 
-[Português](README.md) · **English**
+<p align="center">
+  <a href="README.md" title="Ler em português" aria-label="Ler em português">Português</a> · <strong>English</strong>
+</p>
+
+---
 
 By default, only the SHA-256 hash of each document leaves your machine. The script does not upload, move or delete anything unless you ask. Its messages are in Brazilian Portuguese.
 

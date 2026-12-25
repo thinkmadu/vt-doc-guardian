@@ -1,6 +1,6 @@
 [project]
 name = "vt-doc-guardian"
-version = "0.1.1"
+version = "0.2.0"
 description = "Consulta documentos no VirusTotal pelo hash e avisa quais foram detectados"
 readme = "README.md"
 license = "MIT"
